@@ -11,7 +11,7 @@ namespace APIVerve.API.FaceDetector
     public class FaceDetectorQueryOptions
     {
         /// <summary>
-        /// Image file upload (JPG, PNG, GIF, WebP supported, max 10MB)
+        /// Image file upload (JPG, PNG, GIF, WebP and HEIC supported, max 10MB)
         /// </summary>
         [JsonProperty("image")]
         public string Image { get; set; }
