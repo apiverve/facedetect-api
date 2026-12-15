@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/facedetect?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [image] (required) - Image file upload (JPG, PNG, GIF, WebP supported, max 10MB)
+/// * [image] (required) - Image file upload (JPG, PNG, GIF, WebP and HEIC supported, max 10MB)
 /// * [confidence] - Minimum confidence threshold for face detection (0.1 to 1.0) [min: 0.1, max: 1]
 class FacedetectClient {
   final String apiKey;
